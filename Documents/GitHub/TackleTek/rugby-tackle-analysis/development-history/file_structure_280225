@@ -1,0 +1,12 @@
+pose-estimation-project/
+├── src/
+│   ├── main_update_1.py
+│   ├── video_analyzer_update_1.py
+│   ├── analyze.py
+│   ├── pose_estimator.py
+│   ├── blue_rectangle_detector.py
+│   ├── frame_annotator.py
+│   ├── draw_target_zone.py
+│   ├── calculate_speeds.py
+│   ├── plot_results.py
+│   └── requirements.txt

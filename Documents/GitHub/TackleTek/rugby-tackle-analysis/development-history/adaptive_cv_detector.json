@@ -1,0 +1,58 @@
+{
+  "color_ranges": {
+    "green": {
+      "lower": [
+        34.2,
+        0.0,
+        0.0
+      ],
+      "upper": [
+        103.8,
+        255.0,
+        187.9
+      ],
+      "description": "Green tackle bags (learned)"
+    },
+    "blue": {
+      "lower": [
+        100,
+        50,
+        100
+      ],
+      "upper": [
+        140,
+        220,
+        220
+      ],
+      "description": "Blue tackle bags (learned)"
+    }
+  },
+  "geometric_constraints": {
+    "expected_width_range": [
+      80,
+      97
+    ],
+    "expected_height_range": [
+      324,
+      367
+    ],
+    "expected_ratio_range": [
+      3.4385195035460994,
+      4.281738586616635
+    ]
+  },
+  "morphological_parameters": {
+    "kernel_small_shape": [
+      3,
+      3
+    ],
+    "kernel_medium_shape": [
+      6,
+      6
+    ],
+    "kernel_large_shape": [
+      8,
+      8
+    ]
+  }
+}

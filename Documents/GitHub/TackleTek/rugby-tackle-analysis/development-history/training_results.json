@@ -1,0 +1,33 @@
+{
+  "data_stats": {
+    "unique_videos": 5,
+    "detector_distribution": {
+      "manual": 255
+    },
+    "frame_range": [
+      0,
+      148
+    ],
+    "total_annotations": 255
+  },
+  "cv_detector": {
+    "model_path": "models/adaptive_cv_detector.json",
+    "metrics": {
+      "color_ranges": {
+        "green": {
+          "h_range": [
+            34.2,
+            103.8
+          ],
+          "s_range": [
+            0.0,
+            255.0
+          ],
+          "v_range": [
+            0.0,
+            187.9
+          ]
+        },
+        "blue": {
+          "h_range": [
+            
